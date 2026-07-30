@@ -1,50 +1,49 @@
 package collections.queue;
 
-// add, remove, search, iterate
+// PriorityQueue: 
+
 import java.util.*;
-class priorityqueue{
-    public static void main(String[] args){
-        
-        PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+class Main {
+    public static void main(String[] args) {
+        PriorityQueue<Integer> pq = new PriorityQueue<>(Collections.reverseOrder());
+        System.out.println("PriorityQueue :");
+        System.out.println();
         // add
-        pq.add(5);
-        pq.add(4);
         pq.add(3);
         pq.add(2);
         pq.add(1);
-        System.out.println(pq);
-        // Remove
-        pq.remove(Integer.valueOf(2));
-        pq.remove(2);
-        System.out.println(pq);
-        // Search
-        System.out.println(pq.contains(5));
-        // Iterate
-        for(int i: pq){
-            System.out.print(i+" ");
-        }
-        System.out.println();
-        // Sort
-        pq.add(2);
-        pq.add(47);
+        pq.add(4);
+        pq.add(5);
+        System.out.println("Add : "+pq);
+        // remove
+        pq.remove(1);
+        System.out.println("Remove : "+pq);
+        // search
+        System.out.println("Search : "+pq.contains(4));
+        // sort
         ArrayList<Integer> arr = new ArrayList<>(pq);
         Collections.sort(arr);
-        System.out.println("Sorted :"+arr);
-        // Access
-        System.out.println(pq.peek());
-        // Update
-        System.out.println("update not supported in pq");
-        // Size
-        System.out.println(pq.size());
-        // Check Empty
-        System.out.println(pq.isEmpty());
-        // Clear
+        System.out.println("Sorted : "+arr);
+        // iterate
+        PriorityQueue<Integer> temp = new PriorityQueue<>(pq);
+        System.out.print("Iterate : ");
+        while(!temp.isEmpty()){
+            System.out.print(temp.poll()+" ");
+        }
+        System.out.println();
+        // update
+        System.out.println("Update: Not available");
+        // access
+        System.out.println("Access : "+pq.peek());
+        // size
+        System.out.println("Size : "+pq.size());
+        // check empty
+        System.out.println("Check empty : "+pq.isEmpty());
+        // clear
         pq.clear();
-        System.out.println(pq);
-        System.out.println(pq.isEmpty());
-
+        System.out.println("Clear : "+pq);
     }
-    
 }
 
 

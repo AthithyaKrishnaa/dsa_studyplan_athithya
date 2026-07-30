@@ -1,46 +1,45 @@
 package collections.map;
 
-// put, remove, search, iterate
-import java.util.*;
-class linkedhashmap{
-    public static void main(String[] args){
-        
-        LinkedHashMap<Integer,String> lhm = new LinkedHashMap<>();
-        // put
-        lhm.put(5,"e");
-        lhm.put(4,"d");
-        lhm.put(3,"c");
-        lhm.put(2,"b");
-        lhm.put(1,"a");
-        System.out.println(lhm);
-        // Remove
-        lhm.remove(Integer.valueOf(2));
-        lhm.remove(2);
-        System.out.println(lhm);
-        // Search
-        System.out.println(lhm.containsKey(5));
-        System.out.println(lhm.containsValue("d"));
-        // Iterate
-        for(Map.Entry<Integer, String> e: lhm.entrySet()){
-            System.out.println(e.getKey()+" : "+e.getValue());
-        }
-        // Sort
-        TreeMap<Integer, String> tm = new TreeMap<>(lhm);
-        System.out.println("Sorted :"+tm);
-        // Access
-        System.out.println(lhm.get(1));
-        // Update
-        lhm.put(1,"aaa");
-        System.out.println(lhm);
-        // Size
-        System.out.println(lhm.size());
-        // Check Empty
-        System.out.println(lhm.isEmpty());
-        // Clear
-        lhm.clear();
-        System.out.println(lhm);
-        System.out.println(lhm.isEmpty());
+// LinkedHashMap: 
 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        LinkedHashMap<Character, Integer> hm = new LinkedHashMap<>();
+        System.out.println("LinkedHashMap :");
+        System.out.println();
+        // add
+        hm.put('c',3);
+        hm.put('b',2);
+        hm.put('a',1);
+        System.out.println("Add : "+hm);
+        // remove
+        hm.remove('b');
+        System.out.println("Remove : "+hm);
+        // search
+        System.out.println("Search : "+hm.containsKey('a'));
+        System.out.println("Search : "+hm.containsValue(1));
+        // sort
+        TreeMap<Character, Integer> tm = new TreeMap<>(hm);
+        System.out.println("Sorted : "+tm);
+        // iterate
+        System.out.println("Iterate : ");
+        for(Map.Entry<Character, Integer> e : hm.entrySet()){
+            System.out.print(e.getKey()+" : "+e.getValue()+" ");
+        }
+        System.out.println();
+        // update
+        hm.put('a',11);
+        System.out.println("Updated : "+hm);
+        // access
+        System.out.println("Access : "+hm.get('a'));
+        // size
+        System.out.println("Size : "+hm.size());
+        // check empty
+        System.out.println("Check empty : "+hm.isEmpty());
+        // clear
+        hm.clear();
+        System.out.println("Clear : "+hm);
     }
-    
 }
