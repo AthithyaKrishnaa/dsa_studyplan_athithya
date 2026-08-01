@@ -16,6 +16,8 @@ public class exceptionhandling {
             int c= a/b;
         }catch(Exception e){
             System.out.println(e.getMessage());
+        }finally{
+            System.out.println("Finally block executed");   
         }
     }
     static void checkNum(int num) throws Exception{
