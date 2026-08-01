@@ -4,7 +4,7 @@ package collections.set;
 
 import java.util.*;
 
-class Main {
+class hashset {
     public static void main(String[] args) {
         HashSet<Integer> hs = new HashSet<>();
         System.out.println("HashSet :");

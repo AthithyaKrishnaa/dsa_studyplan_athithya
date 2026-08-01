@@ -4,7 +4,7 @@ package collections.set;
 
 import java.util.*;
 
-class Main {
+class treeset {
     public static void main(String[] args) {
         TreeSet<Integer> hs = new TreeSet<>();
         System.out.println("TreeSet :");

@@ -4,7 +4,7 @@ package collections.map;
 
 import java.util.*;
 
-class Main {
+class treemap {
     public static void main(String[] args) {
         TreeMap<Character, Integer> hm = new TreeMap<>();
         System.out.println("TreeMap :");
